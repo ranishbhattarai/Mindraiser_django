@@ -5,4 +5,5 @@ urlpatterns = [
     path('home/', home,),
     # path('contact/', contact, name='contact'),
     # path('about/', about, name='about'),
+    path('base/', base, name='base'),
 ]

@@ -27,3 +27,6 @@ def home(request):
     }]
     context = {'people': people}
     return render(request, 'home.html', context)
+
+def base(request):
+    return render(request, 'base.html')

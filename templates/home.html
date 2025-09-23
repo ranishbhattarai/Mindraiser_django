@@ -1,31 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% extends 'base.html' %}
+{% block title %}
     <title>Home</title>
-</head>
-<body>
-    <h1>Welcome to the Home Page</h1>
-    <p>This is a simple HTML template.</p>
-    <table border="1">
-        <thead>
-            <tr>
-                <th>id</th>
-                <th>name</th>
-                <th>age</th>
-            </tr>
-            
-        <tbody>
+{% endblock title %}
+
+{% block body %}
+    <div class="container mt-4">
+        <h1>Home Page</h1>
+        <p>Welcome to the home page!</p>
+        <h2>People List</h2>
+        {% if people %}
+        <div class="list-group">
             {% for person in people %}
-            <tr>
-                <td>{{ person.id }}</td>
-                <td>{{ person.name }}</td>
-                <td>{{ person.age }}</td>
-            </tr>
+            <div class="list-group-item">
+                {{ person.name }} - Age: {{ person.age }}
+            </div>
             {% endfor %}
-            
-        </tbody>
-    </table>
-</body>
-</html>
+        </div>
+        {% else %}
+        <p>No people found.</p>
+        {% endif %}
+    </div>
+{% endblock body %}

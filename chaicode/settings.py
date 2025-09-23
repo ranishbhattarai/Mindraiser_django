@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'TodoList',
 ]
 # middleware is a framework of hooks into Django's request/response processing.
 # It's a light, low-level "plugin" system for globally altering Django's input or output

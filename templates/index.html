@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}
+    <title>Home</title>
+{% endblock title %}
+
+{% block body %}
+    <div class="container mt-4">
+        <h1>Home Page</h1>
+        <p>Welcome to the home page!</p>
+        <h2>People List</h2>
+        {% if people %}
+        <div class="list-group">
+            {% for person in people %}
+            <div class="list-group-item">
+                {{ person.name }} - Age: {{ person.age }}
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <p>No people found.</p>
+        {% endif %}
+    </div>
+{% endblock body %}
